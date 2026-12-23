@@ -26,8 +26,6 @@ A Quake III Arena port designed for running in vanilla JavaScript pre-ECMAScript
 ---
 
 
-![alt screenshot](https://lrusso.github.io/Quake3/Quake3.jpg)
-
 ## Reference Links
 
 - [Quake III Arena](https://lrusso.github.io/Quake3/Quake3.htm)
