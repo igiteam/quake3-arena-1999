@@ -12,6 +12,8 @@ A Quake III Arena port designed for running in vanilla JavaScript pre-ECMAScript
 [https://api.github.com/repos/igiteam/quake3-arena-1999/git/trees/main?recursive=1](https://api.github.com/repos/igiteam/quake3-arena-1999/git/trees/main?recursive=1)
 
 ## Base of the gameplay
+[![Quake 3 Arena](https://raw.githubusercontent.com/igiteam/quake3-arena-1999/refs/heads/master/Quake3.jpg)](https://igiteam.github.io/quake3-arena-1999/?demo)
+
 [![How 1999 Quake 3 Teaches Elite Software Engineering](https://img.youtube.com/vi/NeLkxuzCssA/maxresdefault.jpg)](https://ytembed.macosxjs.com/?TmVMa3h1ekNzc0E)
 
 [![Quake III Arena – Intro + All Cinematics (4K quality)](https://img.youtube.com/vi/bKLYT-Wf_YM/maxresdefault.jpg)](https://ytembed.macosxjs.com/?YktMWVQtV2ZfWU0)
