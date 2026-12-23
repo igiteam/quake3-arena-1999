@@ -6,40 +6,27 @@
   <title>Quake III Arena</title>
 
   <meta name="description"
-    content="A Quake III Arena port designed for running in vanilla JavaScript pre-ECMAScript 2015 (no WebAssembly) ">
+    content="A Quake III Arena port designed for running in vanilla JavaScript pre-ECMAScript 2015 (no WebAssembly)">
   <meta name="keywords" content="Quake 3 Arena">
-  <link rel="icon" href="https://cdn.gitgpt.chat/rtx/images/quake3favicon.png" type="image/png">
-  <link rel="apple-touch-icon" href="https://cdn.gitgpt.chat/rtx/images/quake3favicon.png" sizes="180x180">
-  <link rel="icon" type="image/png" href="https://cdn.gitgpt.chat/rtx/images/quake3favicon.png" sizes="192x192">
-  <link rel="icon" type="image/png" href="https://cdn.gitgpt.chat/rtx/images/quake3favicon.png" sizes="512x512">
+  <link rel="icon" href="https://raw.githubusercontent.com/igiteam/quake3-arena-1999/refs/heads/master/quake3arena.png" type="image/png">
+  <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/igiteam/quake3-arena-1999/refs/heads/master/quake3arena.png" sizes="180x180">
+  <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/igiteam/quake3-arena-1999/refs/heads/master/quake3arena.png" sizes="192x192">
+  <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/igiteam/quake3-arena-1999/refs/heads/master/quake3arena.png" sizes="512x512">
   <meta itemprop="name" content="Quake III Arena">
   <meta itemprop="description"
-    content="A Quake III Arena port designed for running in vanilla JavaScript pre-ECMAScript 2015 (no WebAssembly) ">
-  <meta itemprop="image" content="https://cdn.gitgpt.chat/rtx/images/quake3-arena-meta.png">
+    content="A Quake III Arena port designed for running in vanilla JavaScript pre-ECMAScript 2015 (no WebAssembly)">
+  <meta itemprop="image" content="https://raw.githubusercontent.com/igiteam/quake3-arena-1999/refs/heads/master/quake3arena.png">
   <meta property="og:title" content="Quake III Arena">
   <meta property="og:description"
-    content="A Quake III Arena port designed for running in vanilla JavaScript pre-ECMAScript 2015 (no WebAssembly) ">
-  <meta property="og:image" content="https://cdn.gitgpt.chat/rtx/images/quake3-arena-meta.png">
+    content="A Quake III Arena port designed for running in vanilla JavaScript pre-ECMAScript 2015 (no WebAssembly)">
+  <meta property="og:image" content="https://raw.githubusercontent.com/igiteam/quake3-arena-1999/refs/heads/master/quake3arena.png">
   <meta property="og:url" content="">
   <meta property="og:type" content="website">
   <meta name="twitter:title" content="Quake III Arena">
   <meta name="twitter:description"
-    content="A Quake III Arena port designed for running in vanilla JavaScript pre-ECMAScript 2015 (no WebAssembly) ">
-  <meta name="twitter:image" content="https://cdn.gitgpt.chat/rtx/images/quake3-arena-meta.png">
+    content="A Quake III Arena port designed for running in vanilla JavaScript pre-ECMAScript 2015 (no WebAssembly)">
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/igiteam/quake3-arena-1999/refs/heads/master/quake3arena.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="description"
-    content="A Quake III Arena port designed for running in vanilla JavaScript pre-ECMAScript 2015 (no WebAssembly) ">
-
-  <link rel="apple-touch-icon" href="https://cdn.gitgpt.chat/rtx/images/quake3favicon.png" sizes="180x180">
-
-  <meta itemprop="description"
-    content="A Quake III Arena port designed for running in vanilla JavaScript pre-ECMAScript 2015 (no WebAssembly) ">
-
-  <meta property="og:description"
-    content="A Quake III Arena port designed for running in vanilla JavaScript pre-ECMAScript 2015 (no WebAssembly) ">
-
-  <meta name="twitter:description"
-    content="A Quake III Arena port designed for running in vanilla JavaScript pre-ECMAScript 2015 (no WebAssembly) ">
 
   <style>
     html,
@@ -67,7 +54,7 @@
       background-size: 75% auto;
       background-position: center center;
       background-repeat: no-repeat;
-      background-image: url("https://cdn.gitgpt.chat/rtx/images/quake-3-arena.png")
+      background-image: url("https://raw.githubusercontent.com/igiteam/quake3-arena-1999/refs/heads/master/quake3arena.png")
     }
 
     #container {
@@ -76,32 +63,6 @@
 
     input[type=file] {
       display: none
-    }
-
-    #email {
-      position: fixed;
-      right: 0;
-      bottom: 0;
-      padding-right: 15px;
-      line-height: 3.2;
-      font-family: Arial;
-      font-size: 16px;
-      color: #fff;
-      user-select: none;
-      -webkit-user-select: none
-    }
-
-    #email a {
-      text-decoration: none;
-      color: #fff;
-      background-color: transparent;
-      border: 0;
-      outline: 0
-    }
-
-    #email a:focus {
-      text-decoration: none;
-      outline: 1px solid #fff
     }
 
     #demo-loader {
@@ -194,74 +155,22 @@
       background: #fff
     }
 
-    .lds-spinner div:nth-child(1) {
-      transform: rotate(0deg);
-      animation-delay: -1.1s
-    }
-
-    .lds-spinner div:nth-child(2) {
-      transform: rotate(30deg);
-      animation-delay: -1s
-    }
-
-    .lds-spinner div:nth-child(3) {
-      transform: rotate(60deg);
-      animation-delay: -.9s
-    }
-
-    .lds-spinner div:nth-child(4) {
-      transform: rotate(90deg);
-      animation-delay: -.8s
-    }
-
-    .lds-spinner div:nth-child(5) {
-      transform: rotate(120deg);
-      animation-delay: -.7s
-    }
-
-    .lds-spinner div:nth-child(6) {
-      transform: rotate(150deg);
-      animation-delay: -.6s
-    }
-
-    .lds-spinner div:nth-child(7) {
-      transform: rotate(180deg);
-      animation-delay: -.5s
-    }
-
-    .lds-spinner div:nth-child(8) {
-      transform: rotate(210deg);
-      animation-delay: -.4s
-    }
-
-    .lds-spinner div:nth-child(9) {
-      transform: rotate(240deg);
-      animation-delay: -.3s
-    }
-
-    .lds-spinner div:nth-child(10) {
-      transform: rotate(270deg);
-      animation-delay: -.2s
-    }
-
-    .lds-spinner div:nth-child(11) {
-      transform: rotate(300deg);
-      animation-delay: -.1s
-    }
-
-    .lds-spinner div:nth-child(12) {
-      transform: rotate(330deg);
-      animation-delay: 0s
-    }
+    .lds-spinner div:nth-child(1) { transform: rotate(0deg); animation-delay: -1.1s }
+    .lds-spinner div:nth-child(2) { transform: rotate(30deg); animation-delay: -1s }
+    .lds-spinner div:nth-child(3) { transform: rotate(60deg); animation-delay: -.9s }
+    .lds-spinner div:nth-child(4) { transform: rotate(90deg); animation-delay: -.8s }
+    .lds-spinner div:nth-child(5) { transform: rotate(120deg); animation-delay: -.7s }
+    .lds-spinner div:nth-child(6) { transform: rotate(150deg); animation-delay: -.6s }
+    .lds-spinner div:nth-child(7) { transform: rotate(180deg); animation-delay: -.5s }
+    .lds-spinner div:nth-child(8) { transform: rotate(210deg); animation-delay: -.4s }
+    .lds-spinner div:nth-child(9) { transform: rotate(240deg); animation-delay: -.3s }
+    .lds-spinner div:nth-child(10) { transform: rotate(270deg); animation-delay: -.2s }
+    .lds-spinner div:nth-child(11) { transform: rotate(300deg); animation-delay: -.1s }
+    .lds-spinner div:nth-child(12) { transform: rotate(330deg); animation-delay: 0s }
 
     @keyframes lds-spinner {
-      0% {
-        opacity: 1
-      }
-
-      to {
-        opacity: 0
-      }
+      0% { opacity: 1 }
+      to { opacity: 0 }
     }
 
     button {
@@ -274,18 +183,8 @@
   <div id="game"></div>
   <div class="pleasewait">
     <div class="lds-spinner">
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
+      <div></div><div></div><div></div><div></div><div></div><div></div>
+      <div></div><div></div><div></div><div></div><div></div><div></div>
     </div>
   </div>
   <div id="container">
@@ -308,25 +207,15 @@
     <!-- Bottom buttons -->
     <div>
       <div id="os-buttons" style="display: none; position: fixed; bottom: 10px; left: 10px; z-index: 10000;">
-        <button id="macos-btn" class="os-btn"
-          style="background: transparent; border: none; padding: 0; margin-right: 10px;">
+        <button id="macos-btn" class="os-btn" style="background: transparent; border: none; padding: 0; margin-right: 10px;">
           <img src="images/macos.png" alt="macOS" style="width: 32px; height: 32px;">
         </button>
-        <button id="windows-btn" class="os-btn"
-          style="background: transparent; border: none; padding: 0; margin-right: 10px;">
+        <button id="windows-btn" class="os-btn" style="background: transparent; border: none; padding: 0; margin-right: 10px;">
           <img src="images/windows.png" alt="Windows" style="width: 32px; height: 32px;">
-        </button>
-        <button id="controller-btn" class="os-btn"
-          style="background: transparent; border: none; padding: 0;  margin-right: 10px;">
-          <img src="images/controller-js.png" alt="controller-js" style="width: 32px; height: 32px;">
-        </button>
-        <button id="touchpad-btn" class="os-btn" style="background: transparent; border: none; padding: 0;">
-          <img src="images/touchpad.png" alt="touchpad-js" style="width: 32px; height: 32px;">
         </button>
       </div>
       <div id="tech-buttons" style="display: none; position: fixed; bottom: 10px; right: 10px; z-index: 10000;">
-        <button id="q3-btn" class="tech-btn"
-          style="background: transparent; border: none; padding: 0; margin-right: 10px;">
+        <button id="q3-btn" class="tech-btn" style="background: transparent; border: none; padding: 0; margin-right: 10px;">
           <img src="images/q3.png" alt="Quake 3" style="width: 32px; height: 32px;">
         </button>
         <button id="js-btn" class="tech-btn" style="background: transparent; border: none; padding: 0;">
@@ -335,19 +224,15 @@
       </div>
     </div>
   </div>
+
   <!-- Quake3-engine-js -->
   <script src="Quake3.min.js"></script>
-  <!-- Quake3-engine-js-pad-controls -->
-  <script src="electron_padcontrols.js"></script>
-  <script src="electron_touchcontrols.js"></script>
-  <script src="virtualgamepad.js"></script>
   <!-- Quake3-engine-js-electron -->
   <script src="electron_macosx.js"></script>
   <script src="electron_windows.js"></script>
+
   <!-- Quake3-engine-js-run-game -->
   <script>
-    // VirtualGamepad.applyPreset("compact");;
-    //
     var container = document.getElementById("container")
     var gameWrapper = document.getElementById("game")
     var demoLoader = document.getElementById("demo-loader")
@@ -435,12 +320,6 @@
             files: event.target.files,
             cbStarted: function cbStarted() {
               pleaseWait.style.display = "none"
-              // Initialize mobile controller after game starts
-              if (window.MobileController && window.MobileController.isMobile()) {
-                window.MobileController.init();
-                // Optional: Map joystick inputs to Quake 3 controls
-                setupQuake3Controls();
-              }
             },
           })
         })
@@ -463,34 +342,29 @@
       }
     })
   </script>
+
   <script>
-      // Add this script after your existing game script
       (function () {
         'use strict';
 
-        // Get references to the button containers
         const osButtons = document.getElementById('os-buttons');
         const techButtons = document.getElementById('tech-buttons');
 
-        // Check if elements exist
         if (!osButtons || !techButtons) {
           console.error('Button containers not found');
           return;
         }
 
-        // Variables for hover detection
         let showButtons = false;
         let hoverTimeout = null;
-        const BOTTOM_THRESHOLD = 0.3; // 30% from bottom
+        const BOTTOM_THRESHOLD = 0.3;
 
-        // Function to check if mouse is in bottom 30% of screen
         function isInBottomZone(y) {
           const windowHeight = window.innerHeight;
           const threshold = windowHeight * (1 - BOTTOM_THRESHOLD);
           return y >= threshold;
         }
 
-        // Function to show buttons
         function showAllButtons() {
           if (!showButtons) {
             showButtons = true;
@@ -499,7 +373,6 @@
           }
         }
 
-        // Function to hide buttons
         function hideAllButtons() {
           if (showButtons) {
             showButtons = false;
@@ -508,41 +381,33 @@
           }
         }
 
-        // Mouse move handler
         function handleMouseMove(e) {
           const mouseY = e.clientY;
 
           if (isInBottomZone(mouseY)) {
-            // Mouse is in bottom zone, show buttons
             clearTimeout(hoverTimeout);
             showAllButtons();
 
-            // Set timeout to hide buttons when mouse leaves bottom zone
             hoverTimeout = setTimeout(() => {
               if (!isInBottomZone(mouseY)) {
                 hideAllButtons();
               }
             }, 500);
           } else {
-            // Mouse is NOT in bottom zone
             clearTimeout(hoverTimeout);
             hideAllButtons();
           }
         }
 
-        // Mouse leave handler for window
         function handleMouseLeave() {
           clearTimeout(hoverTimeout);
           hideAllButtons();
         }
 
-        // Button click handlers (empty for now)
         function setupButtonHandlers() {
           const buttons = [
             { id: 'macos-btn', name: 'macOS' },
             { id: 'windows-btn', name: 'Windows' },
-            { id: 'controller-btn', name: 'Controller' },
-            { id: 'touchpad-btn', name: 'Touchpad' },
             { id: 'q3-btn', name: 'Quake3' },
             { id: 'js-btn', name: 'JavaScript' }
           ];
@@ -556,44 +421,29 @@
                 let url = '';
 
                 if (button.name == "macOS") {
-                  // Add macOS related URL
-                  window.macosxJS("Quake3", "https://cdn.gitgpt.chat/rtx/images/quake3favicon.png", "https://cdn.gitgpt.chat/rtx/images/quake3-area-meta.png");
+                  window.macosxJS("Quake3", "https://raw.githubusercontent.com/igiteam/quake3-arena-1999/refs/heads/master/quake3arena.png", "https://raw.githubusercontent.com/igiteam/quake3-arena-1999/refs/heads/master/quake3arena.png");
                 } else if (button.name == "Windows") {
-                  // Add Windows related URL
-                  window.windowsJS("Quake3", "https://cdn.gitgpt.chat/rtx/images/quake3favicon.png", "https://cdn.gitgpt.chat/rtx/images/quake3-area-meta.png");
-                } else if (button.name == "Controller") {
-                  // Add Windows related URL
-                } else if (button.name == "Touchpad") {
-                  window.VirtualGamepad.toggleVirtualGamepad();
-                  // Add Windows related URL
+                  window.windowsJS("Quake3", "https://raw.githubusercontent.com/igiteam/quake3-arena-1999/refs/heads/master/quake3arena.png", "https://raw.githubusercontent.com/igiteam/quake3-arena-1999/refs/heads/master/quake3arena.png");
                 } else if (button.name == "Quake3") {
                   url = 'https://github.com/inolen/quakejs';
                 } else if (button.name == "JavaScript") {
                   url = 'https://en.wikipedia.org/wiki/ECMAScript';
                 }
-                // If a URL is defined, open it in a new tab
                 if (url) {
                   window.open(url, '_blank');
                 }
-                // Empty click handler for now
               });
             }
           });
         }
 
-        // Initialize everything when DOM is ready
         document.addEventListener('DOMContentLoaded', function () {
           setupButtonHandlers();
-
-          // Add event listeners
           document.addEventListener('mousemove', handleMouseMove);
           document.addEventListener('mouseleave', handleMouseLeave);
-
-          // Also hide buttons on scroll (optional)
           window.addEventListener('scroll', hideAllButtons);
         });
 
-        // Clean up on page unload
         window.addEventListener('unload', function () {
           document.removeEventListener('mousemove', handleMouseMove);
           document.removeEventListener('mouseleave', handleMouseLeave);
@@ -601,62 +451,6 @@
         });
 
       })();
-  </script>
-  <script>
-    function setupQuake3Controls() {
-      if (!window.MobileController || !window.MobileController.isEnabled()) return;
-
-      // Example: Poll joystick inputs in your game loop
-      function gameLoop() {
-        const input = window.MobileController.getInput();
-
-        // Map left joystick to movement (WASD)
-        if (input.left.direction !== 'C') {
-          // Forward/Backward
-          if (input.left.normalized.y < -0.3) {
-            // Press 'W' key for forward
-            simulateKeyPress('KeyW');
-          } else if (input.left.normalized.y > 0.3) {
-            // Press 'S' key for backward
-            simulateKeyPress('KeyS');
-          }
-
-          // Left/Right
-          if (input.left.normalized.x < -0.3) {
-            // Press 'A' key for left
-            simulateKeyPress('KeyA');
-          } else if (input.left.normalized.x > 0.3) {
-            // Press 'D' key for right
-            simulateKeyPress('KeyD');
-          }
-        }
-
-        // Map right joystick to mouse movement (look)
-        if (input.right.direction !== 'C') {
-          const mouseSensitivity = 5;
-          const mouseX = input.right.normalized.x * mouseSensitivity;
-          const mouseY = input.right.normalized.y * mouseSensitivity;
-
-          // Simulate mouse movement
-          simulateMouseMove(mouseX, mouseY);
-        }
-
-        requestAnimationFrame(gameLoop);
-      }
-
-      // Helper functions for key simulation
-      function simulateKeyPress(keyCode) {
-        const event = new KeyboardEvent('keydown', { code: keyCode });
-        document.dispatchEvent(event);
-      }
-
-      function simulateMouseMove(deltaX, deltaY) {
-        // You would need to hook into Quake 3's mouse handling
-        // This depends on how Quake 3 JS is implemented
-      }
-      // Start game loop
-      gameLoop();
-    }
   </script>
 </body>
 
