@@ -18,6 +18,8 @@ A Quake III Arena port designed for running in vanilla JavaScript pre-ECMAScript
 
 [![Quake III Arena – Intro + All Cinematics (4K quality)](https://img.youtube.com/vi/bKLYT-Wf_YM/maxresdefault.jpg)](https://ytembed.macosxjs.com/?YktMWVQtV2ZfWU0)
 
+[![HOW TO ADD PLAYER MODELS TO QUAKE 3 ARENA](https://img.youtube.com/vi/BPFEi5ua6sU/maxresdefault.jpg)](https://ytembed.macosxjs.com/?QlBGRWk1dWE2c1U)
+
 ## WS11WineCX20.0.4 (MacOSX Big Sur 32bit)
 [WS11WineCX20.0.4.tar.7z](https://github.com/vitor251093/porting-kit-engines/releases/download/wineskin/WS11WineCX20.0.4.tar.7z)
 
